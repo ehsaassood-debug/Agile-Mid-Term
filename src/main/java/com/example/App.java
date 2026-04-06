@@ -10,9 +10,9 @@ public class StudentAttendanceAnalyzer {
         double attendancePercentage = (classesAttended / (double) totalClasses) * 100;
         
         // Display student information
-        System.out.println("Student Name: " + studentName);
-        System.out.println("Classes Attended: " + classesAttended);
-        System.out.println("Total Classes: " + totalClasses);
+        System.out.println("Student's Name: " + studentName);
+        System.out.println("No of Classes Attended: " + classesAttended);
+        System.out.println("Total Classes in this semester: " + totalClasses);
         System.out.println("Attendance Percentage: " + String.format("%.2f", attendancePercentage) + "%");
         System.out.println();
         
